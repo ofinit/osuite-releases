@@ -1,10 +1,10 @@
 {
-  "version": "0.99.1",
-  "file": "OSuite_0.99.1_x64_en-US.msi",
-  "size": 125985474,
-  "sha256": "d6cf384b4a9893b2afb7fcb3867ba3cd7c86ef37b8cd8d655185217692f7da2c",
+  "version": "0.99.2",
+  "file": "OSuite_0.99.2_x64_en-US.msi",
+  "size": 126075881,
+  "sha256": "7a6a16fccbbeee955f3d79c505a303c8e2b4a60cd3cc964df052fbaee5d14768",
   "published": "2026-11-29",
-  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.1/OSuite_0.99.1_x64_en-US.msi",
-  "notes": "Tidier screens: every list fits one row with Filter and More, one main button per screen, a Help and feedback menu, and a Design system for administrators.",
+  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.2/OSuite_0.99.2_x64_en-US.msi",
+  "notes": "AI Employees act on their own once they have learned: routine replies, payment reminders and quotation follow-ups, each signed as an AI assistant, with two minutes to stop it.",
   "important": false
 }
