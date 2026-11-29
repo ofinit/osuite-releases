@@ -1,10 +1,10 @@
 {
-  "version": "0.99.0",
-  "file": "OSuite_0.99.0_x64_en-US.msi",
-  "size": 125985321,
-  "sha256": "f9a152f0807fae05704738bcf3e8b6e5541f855a7852f301ac03c13360af0d48",
+  "version": "0.99.1",
+  "file": "OSuite_0.99.1_x64_en-US.msi",
+  "size": 125985474,
+  "sha256": "d6cf384b4a9893b2afb7fcb3867ba3cd7c86ef37b8cd8d655185217692f7da2c",
   "published": "2026-11-29",
-  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.0/OSuite_0.99.0_x64_en-US.msi",
-  "notes": "AI Employees: hire an AI receptionist, sales desk or collections clerk that works in its hours. OSuite Bot hands you its files, reads whole PDFs and shows where it looked.",
+  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.1/OSuite_0.99.1_x64_en-US.msi",
+  "notes": "Tidier screens: every list fits one row with Filter and More, one main button per screen, a Help and feedback menu, and a Design system for administrators.",
   "important": false
 }
