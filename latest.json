@@ -1,10 +1,10 @@
 {
-  "version": "0.99.6",
-  "file": "OSuite_0.99.6_x64_en-US.msi",
-  "size": 126162187,
-  "sha256": "0b5b2ff5be6985a0e437f18080c4a6ce1e92763ce1bd1239d11210cfe9495810",
+  "version": "0.99.7",
+  "file": "OSuite_0.99.7_x64_en-US.msi",
+  "size": 126141081,
+  "sha256": "911fb71dfc7b5ddfdea5719ba730eeab34f4c84afa6e3e078e52ef0e78c79f51",
   "published": "2026-11-30",
-  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.6/OSuite_0.99.6_x64_en-US.msi",
-  "notes": "The Code editor opens like any editor, with its own project folders, and says why if it cannot start.",
+  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.7/OSuite_0.99.7_x64_en-US.msi",
+  "notes": "The Code editor is removed: use your own editor for your projects. OSuite Bot still codes in the folders you give it.",
   "important": false
 }
