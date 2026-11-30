@@ -1,10 +1,10 @@
 {
-  "version": "0.99.3",
-  "file": "OSuite_0.99.3_x64_en-US.msi",
-  "size": 126092265,
-  "sha256": "619e2f3065ef84d8ecf0c885a6604de990d8db2158f9810f553b2b22e77288a5",
+  "version": "0.99.4",
+  "file": "OSuite_0.99.4_x64_en-US.msi",
+  "size": 126170379,
+  "sha256": "c364afb08588535cb8fec1704ebf34c2f38f4d1e0e04dbf0a713a36ed08d6bf8",
   "published": "2026-11-30",
-  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.3/OSuite_0.99.3_x64_en-US.msi",
-  "notes": "AI Employees have a workday: their month at a glance, time off and holidays, and lessons from what you stop.",
+  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.4/OSuite_0.99.4_x64_en-US.msi",
+  "notes": "Requests between teams: ask another person’s AI employee for work; its person approves it, and it becomes a task in Projects.",
   "important": false
 }
