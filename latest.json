@@ -1,10 +1,10 @@
 {
-  "version": "0.99.4",
-  "file": "OSuite_0.99.4_x64_en-US.msi",
-  "size": 126170379,
-  "sha256": "c364afb08588535cb8fec1704ebf34c2f38f4d1e0e04dbf0a713a36ed08d6bf8",
+  "version": "0.99.5",
+  "file": "OSuite_0.99.5_x64_en-US.msi",
+  "size": 126149899,
+  "sha256": "cf8d10558229cd48166fe697db04237ba241a1b5663aa0633d4294e5911a6846",
   "published": "2026-11-30",
-  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.4/OSuite_0.99.4_x64_en-US.msi",
-  "notes": "Requests between teams: ask another person’s AI employee for work; its person approves it, and it becomes a task in Projects.",
+  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.5/OSuite_0.99.5_x64_en-US.msi",
+  "notes": "AI Employees sits right under OSuite Bot in the menu.",
   "important": false
 }
