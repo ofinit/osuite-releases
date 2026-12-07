@@ -1,10 +1,10 @@
 {
-  "version": "0.99.7",
-  "file": "OSuite_0.99.7_x64_en-US.msi",
-  "size": 126141081,
-  "sha256": "911fb71dfc7b5ddfdea5719ba730eeab34f4c84afa6e3e078e52ef0e78c79f51",
-  "published": "2026-11-30",
-  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.7/OSuite_0.99.7_x64_en-US.msi",
-  "notes": "The Code editor is removed: use your own editor for your projects. OSuite Bot still codes in the folders you give it.",
+  "version": "0.99.8",
+  "file": "OSuite_0.99.8_x64_en-US.msi",
+  "size": 126857898,
+  "sha256": "06126717847764f18fb263a7731de8ee9e4bdbb825574f61880c12f4643be1ff",
+  "published": "2026-12-07",
+  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.8/OSuite_0.99.8_x64_en-US.msi",
+  "notes": "A new computer can start from your backup, and OSuite starts when the installer opens it.",
   "important": false
 }
