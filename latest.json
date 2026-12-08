@@ -1,10 +1,10 @@
 {
-  "version": "0.99.8",
-  "file": "OSuite_0.99.8_x64_en-US.msi",
-  "size": 126857898,
-  "sha256": "06126717847764f18fb263a7731de8ee9e4bdbb825574f61880c12f4643be1ff",
-  "published": "2026-12-07",
-  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.8/OSuite_0.99.8_x64_en-US.msi",
-  "notes": "A new computer can start from your backup, and OSuite starts when the installer opens it.",
-  "important": false
+  "version": "0.99.9",
+  "file": "OSuite_0.99.9_x64_en-US.msi",
+  "size": 126890666,
+  "sha256": "74743d727e643781ceecfbb9785e752d7fa22d1a745296eace19a30a5807283d",
+  "published": "2026-12-08",
+  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.9/OSuite_0.99.9_x64_en-US.msi",
+  "notes": "Commission is paid in full on payslips, and OSuite Bot works again with the latest Microsoft Edge.",
+  "important": true
 }
