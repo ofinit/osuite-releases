@@ -1,10 +1,10 @@
 {
-  "version": "0.99.9",
-  "file": "OSuite_0.99.9_x64_en-US.msi",
-  "size": 126890666,
-  "sha256": "74743d727e643781ceecfbb9785e752d7fa22d1a745296eace19a30a5807283d",
+  "version": "0.99.10",
+  "file": "OSuite_0.99.10_x64_en-US.msi",
+  "size": 126878380,
+  "sha256": "615ace00913cdb31367f716e1d128a3de4f9e84fe0fd0ff06961b1b87e59b192",
   "published": "2026-12-08",
-  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.9/OSuite_0.99.9_x64_en-US.msi",
-  "notes": "Commission is paid in full on payslips, and OSuite Bot works again with the latest Microsoft Edge.",
+  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.10/OSuite_0.99.10_x64_en-US.msi",
+  "notes": "GSTR-3B now sets your input credit against tax the way the GST Act does, and carries what is left to the next month.",
   "important": true
 }
