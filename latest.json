@@ -1,10 +1,10 @@
 {
-  "version": "0.99.12",
-  "file": "OSuite_0.99.12_x64_en-US.msi",
-  "size": 126952108,
-  "sha256": "656cf6fabb4594b2cb6c3398816755c9b5e2c0dac621de0c60bea2a31a50ffef",
+  "version": "0.99.13",
+  "file": "OSuite_0.99.13_x64_en-US.msi",
+  "size": 127026122,
+  "sha256": "d4b7ea8bce9ed4f91003b8ccd3b48c8139aadd48b9694639ca05a4614eaeabc5",
   "published": "2026-12-13",
-  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.12/OSuite_0.99.12_x64_en-US.msi",
-  "notes": "Bringing a backup back from cloud backup works again in the desktop app.",
+  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.13/OSuite_0.99.13_x64_en-US.msi",
+  "notes": "Deliver goods to another address than the customer’s, and shared links show your customer only what is printed.",
   "important": false
 }
