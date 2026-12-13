@@ -1,10 +1,10 @@
 {
-  "version": "0.99.11",
-  "file": "OSuite_0.99.11_x64_en-US.msi",
-  "size": 126960300,
-  "sha256": "73e0be0759c7067465b8651b54c99cbe3bdf46f3b6eb3bad50ee69df8c8bc860",
-  "published": "2026-12-11",
-  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.11/OSuite_0.99.11_x64_en-US.msi",
-  "notes": "Work on the same company from a second computer, and a GSTR-3B marked filed stays as it was filed.",
+  "version": "0.99.12",
+  "file": "OSuite_0.99.12_x64_en-US.msi",
+  "size": 126952108,
+  "sha256": "656cf6fabb4594b2cb6c3398816755c9b5e2c0dac621de0c60bea2a31a50ffef",
+  "published": "2026-12-13",
+  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.12/OSuite_0.99.12_x64_en-US.msi",
+  "notes": "Bringing a backup back from cloud backup works again in the desktop app.",
   "important": false
 }
