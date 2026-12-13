@@ -1,10 +1,10 @@
 {
-  "version": "0.99.13",
-  "file": "OSuite_0.99.13_x64_en-US.msi",
-  "size": 127026122,
-  "sha256": "d4b7ea8bce9ed4f91003b8ccd3b48c8139aadd48b9694639ca05a4614eaeabc5",
+  "version": "0.99.14",
+  "file": "OSuite_0.99.14_x64_en-US.msi",
+  "size": 127207230,
+  "sha256": "efc601c8a252261be9080c7d8275ce9318955bac8b8da589051e549decbf08ea",
   "published": "2026-12-13",
-  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.13/OSuite_0.99.13_x64_en-US.msi",
-  "notes": "Deliver goods to another address than the customer’s, and shared links show your customer only what is printed.",
+  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.14/OSuite_0.99.14_x64_en-US.msi",
+  "notes": "Deliver to is on quotations and in the Billing API, e-invoices say which warehouse the goods left from, and a posted export payment takes its e-BRC.",
   "important": false
 }
