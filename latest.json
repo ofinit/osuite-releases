@@ -1,10 +1,10 @@
 {
-  "version": "0.99.14",
-  "file": "OSuite_0.99.14_x64_en-US.msi",
-  "size": 127207230,
-  "sha256": "efc601c8a252261be9080c7d8275ce9318955bac8b8da589051e549decbf08ea",
-  "published": "2026-12-13",
-  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.14/OSuite_0.99.14_x64_en-US.msi",
-  "notes": "Deliver to is on quotations and in the Billing API, e-invoices say which warehouse the goods left from, and a posted export payment takes its e-BRC.",
+  "version": "0.99.15",
+  "file": "OSuite_0.99.15_x64_en-US.msi",
+  "size": 127239998,
+  "sha256": "4b10fc955769e91d81173d8fa0b852cda379ddd23418a2dc0f423d65156ebd75",
+  "published": "2026-12-14",
+  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.15/OSuite_0.99.15_x64_en-US.msi",
+  "notes": "OSuite now watches the e-invoice portal’s 30-day limit for you, and a customer’s state comes from their GSTIN.",
   "important": false
 }
