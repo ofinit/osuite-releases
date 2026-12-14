@@ -1,10 +1,10 @@
 {
-  "version": "0.99.17",
-  "file": "OSuite_0.99.17_x64_en-US.msi",
-  "size": 127421099,
-  "sha256": "9afb42b778c202b15eea7555cc8ed7bf5333b36f6c89cf03cdc85f00d490122d",
+  "version": "0.99.18",
+  "file": "OSuite_0.99.18_x64_en-US.msi",
+  "size": 127404715,
+  "sha256": "8f186f1e44fc44ba78b119848487575b852ad2bb0b4837ba7ebdbee44d9beaea",
   "published": "2026-12-14",
-  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.17/OSuite_0.99.17_x64_en-US.msi",
-  "notes": "Deemed exports are marked and reported apart, and a challan takes its LR number after the goods leave.",
+  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.18/OSuite_0.99.18_x64_en-US.msi",
+  "notes": "GSTR-1 downloads as one file for the GST portal, and its tables follow the portal more closely.",
   "important": false
 }
