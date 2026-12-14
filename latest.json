@@ -1,10 +1,10 @@
 {
-  "version": "0.99.20",
-  "file": "OSuite_0.99.20_x64_en-US.msi",
-  "size": 127552759,
-  "sha256": "423f80b50650520cd3440a8d9ec71a831c1c0e7a52f178e9271e36acd9a7b4bf",
+  "version": "0.99.21",
+  "file": "OSuite_0.99.21_x64_en-US.msi",
+  "size": 127630889,
+  "sha256": "a809e683fc9701d171db158f4ce95965c2344f1b53f75c9edb3b062949402518",
   "published": "2026-12-14",
-  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.20/OSuite_0.99.20_x64_en-US.msi",
-  "notes": "Know which cheques have cleared, and what your bank balance should be, without a bank statement.",
+  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.21/OSuite_0.99.21_x64_en-US.msi",
+  "notes": "A deemed export invoice names the authorisation it is supplied against, and negative amounts read the usual way.",
   "important": false
 }
