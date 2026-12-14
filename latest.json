@@ -1,10 +1,10 @@
 {
-  "version": "0.99.16",
-  "file": "OSuite_0.99.16_x64_en-US.msi",
-  "size": 127281247,
-  "sha256": "20507ccf03dd6a54088c9488ced2d758cad195300724cd377c4c1adf1977bfb1",
+  "version": "0.99.17",
+  "file": "OSuite_0.99.17_x64_en-US.msi",
+  "size": 127421099,
+  "sha256": "9afb42b778c202b15eea7555cc8ed7bf5333b36f6c89cf03cdc85f00d490122d",
   "published": "2026-12-14",
-  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.16/OSuite_0.99.16_x64_en-US.msi",
-  "notes": "Sell to SEZ units and developers: IGST or LUT, the right e-invoice, and zero-rated in your returns.",
+  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.17/OSuite_0.99.17_x64_en-US.msi",
+  "notes": "Deemed exports are marked and reported apart, and a challan takes its LR number after the goods leave.",
   "important": false
 }
