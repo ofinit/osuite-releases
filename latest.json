@@ -1,10 +1,10 @@
 {
-  "version": "0.99.18",
-  "file": "OSuite_0.99.18_x64_en-US.msi",
-  "size": 127404715,
-  "sha256": "8f186f1e44fc44ba78b119848487575b852ad2bb0b4837ba7ebdbee44d9beaea",
+  "version": "0.99.19",
+  "file": "OSuite_0.99.19_x64_en-US.msi",
+  "size": 127491023,
+  "sha256": "7be66ae8eb20ce96d324cbe4f9fff382c7208efded3f96f341861180e2d6a4e1",
   "published": "2026-12-14",
-  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.18/OSuite_0.99.18_x64_en-US.msi",
-  "notes": "GSTR-1 downloads as one file for the GST portal, and its tables follow the portal more closely.",
+  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.19/OSuite_0.99.19_x64_en-US.msi",
+  "notes": "Sales through marketplaces and delivery apps are in the GSTR-1 file, as table 14.",
   "important": false
 }
