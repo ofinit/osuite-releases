@@ -1,10 +1,10 @@
 {
-  "version": "0.99.24",
-  "file": "OSuite_0.99.24_x64_en-US.msi",
-  "size": 127803514,
-  "sha256": "2b250ef5d748e9d0989e126c32f1fcad1b97af9e02da6f574c1aa0b43bf77722",
+  "version": "0.99.25",
+  "file": "OSuite_0.99.25_x64_en-US.msi",
+  "size": 127787130,
+  "sha256": "53864f1db9e1dccca07cd310416599fe09d5025f189c8c9ee99145fb65d7f6bc",
   "published": "2026-12-15",
-  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.24/OSuite_0.99.24_x64_en-US.msi",
-  "notes": "PF is worked out on wages up to ₹25,000, the ceiling since 17 September 2026. If you run payroll in India, update before the next one.",
+  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.25/OSuite_0.99.25_x64_en-US.msi",
+  "notes": "Payslips always match what payroll puts in the books, and meetings stay on a contact’s timeline.",
   "important": false
 }
