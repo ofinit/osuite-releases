@@ -1,10 +1,10 @@
 {
-  "version": "0.99.21",
-  "file": "OSuite_0.99.21_x64_en-US.msi",
-  "size": 127630889,
-  "sha256": "a809e683fc9701d171db158f4ce95965c2344f1b53f75c9edb3b062949402518",
-  "published": "2026-12-14",
-  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.21/OSuite_0.99.21_x64_en-US.msi",
-  "notes": "A deemed export invoice names the authorisation it is supplied against, and negative amounts read the usual way.",
+  "version": "0.99.22",
+  "file": "OSuite_0.99.22_x64_en-US.msi",
+  "size": 127622697,
+  "sha256": "81637e8029024fbd933a60cb0b44c2ba612c72b1494276440caacf9404a93426",
+  "published": "2026-12-15",
+  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.22/OSuite_0.99.22_x64_en-US.msi",
+  "notes": "Send now on webhooks sends what has just happened, every time.",
   "important": false
 }
