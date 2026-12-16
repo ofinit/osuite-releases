@@ -1,10 +1,10 @@
 {
-  "version": "0.99.25",
-  "file": "OSuite_0.99.25_x64_en-US.msi",
-  "size": 127787130,
-  "sha256": "53864f1db9e1dccca07cd310416599fe09d5025f189c8c9ee99145fb65d7f6bc",
-  "published": "2026-12-15",
-  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.25/OSuite_0.99.25_x64_en-US.msi",
-  "notes": "Payslips always match what payroll puts in the books, and meetings stay on a contact’s timeline.",
+  "version": "0.99.26",
+  "file": "OSuite_0.99.26_x64_en-US.msi",
+  "size": 127848858,
+  "sha256": "5596997a67071ac28dd03677e43829b348e63e89154e79c85d7d48ed1636ca61",
+  "published": "2026-12-16",
+  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.26/OSuite_0.99.26_x64_en-US.msi",
+  "notes": "OSuite now finds posted payrolls whose payslips do not match the books, and whose they are.",
   "important": false
 }
