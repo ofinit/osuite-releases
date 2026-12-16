@@ -1,10 +1,10 @@
 {
-  "version": "0.99.26",
-  "file": "OSuite_0.99.26_x64_en-US.msi",
-  "size": 127848858,
-  "sha256": "5596997a67071ac28dd03677e43829b348e63e89154e79c85d7d48ed1636ca61",
+  "version": "0.99.27",
+  "file": "OSuite_0.99.27_x64_en-US.msi",
+  "size": 128091871,
+  "sha256": "5523f1963d00fdb705cdb4ff9769157c7c023e90132f8334b10de30fda30a8dc",
   "published": "2026-12-16",
-  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.26/OSuite_0.99.26_x64_en-US.msi",
-  "notes": "OSuite now finds posted payrolls whose payslips do not match the books, and whose they are.",
+  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.27/OSuite_0.99.27_x64_en-US.msi",
+  "notes": "PF and ESI follow the new definition of wages, and OSuite works out gratuity, final settlements and leave balances. If you run payroll in India, read this before the next one: take-home pay can change.",
   "important": false
 }
