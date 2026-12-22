@@ -1,10 +1,10 @@
 {
-  "version": "0.99.31",
-  "file": "OSuite_0.99.31_x64_en-US.msi",
-  "size": 128186520,
-  "sha256": "e0661504407c72687122fe3639acf9987a0e0d1eac0312895558cf23d155a846",
+  "version": "0.99.32",
+  "file": "OSuite_0.99.32_x64_en-US.msi",
+  "size": 128190616,
+  "sha256": "f695d5080b87bbab272d376d4f8b36bf2c9774ee8c92a5fc1cad45c9c52b77a2",
   "published": "2026-12-22",
-  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.31/OSuite_0.99.31_x64_en-US.msi",
-  "notes": "Settings › Company scrolls in one place again.",
+  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.32/OSuite_0.99.32_x64_en-US.msi",
+  "notes": "A year-end leave payout covers earned leave above 30 days, as the law has it.",
   "important": false
 }
