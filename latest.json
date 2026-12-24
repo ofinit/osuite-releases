@@ -1,10 +1,10 @@
 {
-  "version": "0.99.35",
-  "file": "OSuite_0.99.35_x64_en-US.msi",
-  "size": 128290820,
-  "sha256": "3f391d84b7a262fdd694b544f790c1e205a2ee85d5f520a69f9946ebf611f480",
+  "version": "0.99.36",
+  "file": "OSuite_0.99.36_x64_en-US.msi",
+  "size": 128307204,
+  "sha256": "1aff7326e45ff55ce485230fe2c104f655232edde71a1301be79de7c5379989d",
   "published": "2026-12-24",
-  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.35/OSuite_0.99.35_x64_en-US.msi",
-  "notes": "Add a customer or vendor from the invoice itself, a clearer contact form, and OSuite starting itself again if it stops.",
+  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.36/OSuite_0.99.36_x64_en-US.msi",
+  "notes": "OSuite 0.99.35 kept offering itself as an update. This version fixes that.",
   "important": false
 }
