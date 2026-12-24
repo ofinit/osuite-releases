@@ -1,10 +1,10 @@
 {
-  "version": "0.99.34",
-  "file": "OSuite_0.99.34_x64_en-US.msi",
-  "size": 128260838,
-  "sha256": "1926191fa3fd5908ce73e04f314efc683ead8c20f7fc8126ad9f0c9acf0ecfb7",
-  "published": "2026-12-23",
-  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.34/OSuite_0.99.34_x64_en-US.msi",
-  "notes": "Goa’s leave rules, a leave book (Form F) for each employee, and backups to Google Drive or OneDrive.",
+  "version": "0.99.35",
+  "file": "OSuite_0.99.35_x64_en-US.msi",
+  "size": 128290820,
+  "sha256": "3f391d84b7a262fdd694b544f790c1e205a2ee85d5f520a69f9946ebf611f480",
+  "published": "2026-12-24",
+  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.35/OSuite_0.99.35_x64_en-US.msi",
+  "notes": "Add a customer or vendor from the invoice itself, a clearer contact form, and OSuite starting itself again if it stops.",
   "important": false
 }
