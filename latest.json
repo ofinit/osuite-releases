@@ -1,10 +1,10 @@
 {
-  "version": "0.99.47",
-  "file": "OSuite_0.99.47_x64_en-US.msi",
+  "version": "0.99.48",
+  "file": "OSuite_0.99.48_x64_en-US.msi",
   "size": 128521078,
-  "sha256": "850cb8792bb03136d46817c78fd14a18d0c9f91ee0a90c161285e79f9897e6b1",
+  "sha256": "840a11e5330fb78aef3cc97decdfe6167df8b09af74609812052c5bfa68864e0",
   "published": "2027-01-01",
-  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.47/OSuite_0.99.47_x64_en-US.msi",
-  "notes": "Follow-up jobs for OSuite Bot work after a job that used the screen.",
+  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.48/OSuite_0.99.48_x64_en-US.msi",
+  "notes": "A bot’s conversation keeps its newest step in view.",
   "important": false
 }
