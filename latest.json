@@ -1,10 +1,10 @@
 {
-  "version": "0.99.48",
-  "file": "OSuite_0.99.48_x64_en-US.msi",
-  "size": 128521078,
-  "sha256": "840a11e5330fb78aef3cc97decdfe6167df8b09af74609812052c5bfa68864e0",
+  "version": "0.99.49",
+  "file": "OSuite_0.99.49_x64_en-US.msi",
+  "size": 128529270,
+  "sha256": "61ff1c620dfc3f458279696a4c222c5bf7ca0fdc9749372b97d9486615f111b4",
   "published": "2027-01-01",
-  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.48/OSuite_0.99.48_x64_en-US.msi",
-  "notes": "A bot’s conversation keeps its newest step in view.",
+  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.49/OSuite_0.99.49_x64_en-US.msi",
+  "notes": "Sign-ups from your website can come in as leads, with its orders.",
   "important": false
 }
