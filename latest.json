@@ -1,10 +1,10 @@
 {
-  "version": "0.99.45",
-  "file": "OSuite_0.99.45_x64_en-US.msi",
-  "size": 128496502,
-  "sha256": "5c9389f9152acc304616fea0d40ce767d5ef15c5fca7c2fab8ac45436bdbcf27",
-  "published": "2026-12-31",
-  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.45/OSuite_0.99.45_x64_en-US.msi",
-  "notes": "Meetings and the browser extension now have their own places in the menu.",
+  "version": "0.99.46",
+  "file": "OSuite_0.99.46_x64_en-US.msi",
+  "size": 128521078,
+  "sha256": "deee9d5903f2927efb069c0c6b9c6ade9452f493065f4d82b5258d65a3c1254d",
+  "published": "2027-01-01",
+  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.46/OSuite_0.99.46_x64_en-US.msi",
+  "notes": "Links from OSuite to the website now use www.osuite.business.",
   "important": false
 }
