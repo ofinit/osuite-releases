@@ -1,10 +1,10 @@
 {
-  "version": "0.99.50",
-  "file": "OSuite_0.99.50_x64_en-US.msi",
-  "size": 128517131,
-  "sha256": "075e758a529c2f909cc20d91d15e62549b44970d60f082bbb51459c247a097a3",
-  "published": "2027-01-01",
-  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.50/OSuite_0.99.50_x64_en-US.msi",
-  "notes": "Choosing the AI for a bot job, and letting it use the screen, are clearer.",
+  "version": "0.99.51",
+  "file": "OSuite_0.99.51_x64_en-US.msi",
+  "size": 128587052,
+  "sha256": "5739ff75a007cc7261f257c85df96abeaf672ce703c0b24f82c93d61cc4c2734",
+  "published": "2027-01-02",
+  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.51/OSuite_0.99.51_x64_en-US.msi",
+  "notes": "Bots and AI employees now remember what they did, from their first job.",
   "important": false
 }
