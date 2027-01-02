@@ -1,10 +1,10 @@
 {
-  "version": "0.99.52",
-  "file": "OSuite_0.99.52_x64_en-US.msi",
-  "size": 128591148,
-  "sha256": "40b337778df31eee6ae0fd26569207d0e87965319f7978dd5155187a66be22dc",
+  "version": "0.99.53",
+  "file": "OSuite_0.99.53_x64_en-US.msi",
+  "size": 128603436,
+  "sha256": "24d9e32c9c267214612af686c0dd22fb52ab1ef6901d503740613247b4585068",
   "published": "2027-01-02",
-  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.52/OSuite_0.99.52_x64_en-US.msi",
-  "notes": "Needs you: one place for everything your bots and AI employees are waiting on you for.",
+  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.53/OSuite_0.99.53_x64_en-US.msi",
+  "notes": "Bots do jobs on websites instead of turning them down.",
   "important": false
 }
