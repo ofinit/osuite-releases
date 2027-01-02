@@ -1,10 +1,10 @@
 {
-  "version": "0.99.51",
-  "file": "OSuite_0.99.51_x64_en-US.msi",
-  "size": 128587052,
-  "sha256": "5739ff75a007cc7261f257c85df96abeaf672ce703c0b24f82c93d61cc4c2734",
+  "version": "0.99.52",
+  "file": "OSuite_0.99.52_x64_en-US.msi",
+  "size": 128591148,
+  "sha256": "40b337778df31eee6ae0fd26569207d0e87965319f7978dd5155187a66be22dc",
   "published": "2027-01-02",
-  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.51/OSuite_0.99.51_x64_en-US.msi",
-  "notes": "Bots and AI employees now remember what they did, from their first job.",
+  "url": "https://github.com/ofinit/osuite-releases/releases/download/v0.99.52/OSuite_0.99.52_x64_en-US.msi",
+  "notes": "Needs you: one place for everything your bots and AI employees are waiting on you for.",
   "important": false
 }
